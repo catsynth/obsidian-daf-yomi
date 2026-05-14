@@ -93,6 +93,11 @@ export default class DafYomi extends Plugin {
 		// that daf is in the old chapter and the next daf is in the new chapter.
 
 	    this.tractates = {
+			"2027-01-24": {startDate: this.makeDate("2028-01-24"), disp: "Keritot", linkName: "keritot", prakim: [9,12,17,21,24], stpdf:"", stc:"", myjl: "keritot-", sf:"Keritot.", dydg: "Keritot%20", hd: "Keritot-", lgg: "keritot-"},
+			"2026-12-22": {startDate: this.makeDate("2026-12-22"), disp: "Temurah", linkName: "temurah", prakim: [14,18,22,25,32], stpdf:"", stc:"", myjl: "temurah-", sf:"Temurah.", dydg: "Temurah%20", hd: "Temurah-", lgg: "temurah-"},
+			"2026-11-19": {startDate: this.makeDate("2026-11-19"), disp: "Arakhin", linkName: "arakhin", prakim: [8,14,17,19,22,24,27,30], stpdf:"", stc:"", myjl: "arakhin-", sf:"Arakhin.", dydg: "Arakhin%20", hd: "Arakhin-", lgg: "arakhin-"},
+			"2026-09-20": {startDate: this.makeDate("2026-09-20"), disp: "Bekhorot", linkName: "bekhorot", prakim: [13,19,26,31,37,43,46,53], stpdf:"", stc:"", myjl: "bekhorot-", sf:"Bekhorot.", dydg: "Bekhorot%20", hd: "Bekhorot-", lgg: "bekhorot-"},
+			"2026-05-02": {startDate: this.makeDate("2026-05-02"), disp: "Chullin", linkName: "chullin", prakim: [27,42,68,78,89,103,117,130,,135,138], stpdf:"", stc:"", myjl: "chullin-", sf:"Chullin.", dydg: "Chullin%20", hd: "Chullin-", lgg: "chullin-"},
 			"2026-01-13": {startDate: this.makeDate("2026-01-13"), disp: "Menachot", linkName: "menachot", prakim: [13,17,38,52,63,72,76,83,87,94,100,104], stpdf:"", stc:"", myjl: "menachot-", sf:"Menachot.", dydg: "Menachot%20", hd: "Menachot-", lgg: "menachot-"},
 			"2025-09-16": {startDate: this.makeDate("2025-9-16"), disp: "Zevachim", linkName: "zevachim", prakim: [15,31,36,47,58,66,70,83,89,92,98,106,112,], stpdf:"", stc:"", myjl: "zevachim-", sf:"Zevachim.", dydg: "Zevachim%20", hd: "Zevachim-", lgg: "zevachim-"},
 			"2025-09-03": {startDate: this.makeDate("2025-09-03"), disp: "Horayot", linkName: "horayot", prakim: [14,19,30,36,38,44,49], stpdf:"", stc:"", myjl: "horayot-", sf:"Horayot.", dydg: "Horayot%20", hd: "Horayot-", lgg: "horayot-"},		
