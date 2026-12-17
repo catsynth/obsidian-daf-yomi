@@ -1,10 +1,10 @@
 {
 	"id": "obsidian-daf-yomi",
 	"name": "Daf Yomi",
-	"version": "1.15.3",
+	"version": "1.16.2",
 	"minAppVersion": "0.9.12",
 	"description": "Fill in Daf Yomi pages",
-	"author": "Adam Lyon",
+	"author": "Adam Lyon / Amanda Chaudhary",
 	"authorUrl": "https://lyon-fnal.github.io",
 	"isDesktopOnly": false
 }
